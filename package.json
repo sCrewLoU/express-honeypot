@@ -15,7 +15,7 @@
     "lfi"
   ],
   "dependencies": {
-    "axios": "^0.28.0",
+    "axios": "^1.13.5",
     "cors": "^2.8.5",
     "country-flag-emoji": "^1.0.3",
     "express": "^4.17.3"
